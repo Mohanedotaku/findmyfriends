@@ -1,0 +1,7 @@
+gradle.projectsEvaluated {
+    project(":telephony") {
+        android {
+            namespace = "com.shounakmulay.telephony"
+        }
+    }
+}
